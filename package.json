@@ -1,6 +1,6 @@
 {
   "name": "@enhanced-dom-react/flip",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "React wrapper for the @enhanced-dom/flip webcomponent",
   "repository": "https://github.com/enhanced-dom/react-flip.git",
   "type": "module",
@@ -25,7 +25,7 @@
   "author": "CD9B4A105290E17E0948E021DF4105107C88693C59C0B891CCC08366C51AEA990902A6A156AC87D88A2FC41422A5E1C3C4071F251F19441C4516000EC25F87DF",
   "license": "MIT",
   "dependencies": {
-    "@enhanced-dom/react": "^0.4.0",
+    "@enhanced-dom/react": "^0.4.0 || ^0.5.0",
     "@enhanced-dom/flip": "^0.1.1"
   },
   "devDependencies": {
